@@ -1,0 +1,1 @@
+Um den Code auszuführen, muss das Repository entweder direkt in die IDE Ihrer Wahl oder in einen beliebigen Ordner geklont werden. Rechts befindet sich außerdem ein Inhaltsverzeichnis, welches helfen soll durch die Dokumentation zu navigieren.
